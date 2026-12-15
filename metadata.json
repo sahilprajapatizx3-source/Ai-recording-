@@ -1,0 +1,6 @@
+{
+  "name": "No1 Recorder",
+  "description": "Crimson and black 60/120 FPS Android game recorder with internal game audio, floating controls, crosshair HUD, real thermal guard, phone cleaner, and game launcher booster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

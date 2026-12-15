@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">No1 Recorder</string>
+    <string name="app_subtitle">CRIMSON PRO CAPTURE • BOOSTER</string>
+
+    <!-- Navigation -->
+    <string name="nav_recorder">Recorder</string>
+    <string name="nav_booster">Booster</string>
+    <string name="nav_recordings">Clips</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Recording Status -->
+    <string name="status_ready">STANDBY</string>
+    <string name="status_countdown">STARTING IN %1$ds</string>
+    <string name="status_recording">LIVE CAPTURE</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_saving">SAVING CLIP…</string>
+
+    <!-- Transport Controls -->
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_start_over">Start Over</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_play">Play</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- FPS & Audio Labels -->
+    <string name="section_frame_rate">FRAME RATE TARGET</string>
+    <string name="fps_60">60 FPS</string>
+    <string name="fps_120">120 FPS</string>
+    <string name="fps_60_desc">Ultra-smooth standard</string>
+    <string name="fps_120_desc">Pro high-refresh capture</string>
+    <string name="section_audio_engine">AUDIO ENGINE</string>
+    <string name="audio_internal">Game Audio</string>
+    <string name="audio_internal_mic">Game + Mic</string>
+    <string name="audio_mic">Mic Only</string>
+    <string name="audio_mute">Muted</string>
+
+    <!-- Floating Controls -->
+    <string name="section_floating_hud">FLOATING CONTROLS</string>
+    <string name="floating_enable_title">Floating Overlay Bubble</string>
+    <string name="floating_enable_desc">Control Start, Pause, Resume, Stop, Start Over &amp; Boost directly on top of games</string>
+    <string name="floating_launch">Show Overlay</string>
+    <string name="floating_hide">Hide Overlay</string>
+    <string name="floating_grant_permission">Grant Overlay Access</string>
+    <string name="floating_active_badge">OVERLAY ACTIVE</string>
+
+    <!-- Booster / No Heat / Cleaner / Game Launcher -->
+    <string name="booster_title">Game Booster</string>
+    <string name="booster_subtitle">NO-HEAT GUARD • PHONE CLEANER • GAME LAUNCHER</string>
+    <string name="poster_badge">BATTLE ROYALE READY</string>
+    <string name="poster_headline">ZERO LAG. NO HEAT.</string>
+    <string name="poster_subline">Auto-close background apps &amp; cool encoder while recording</string>
+
+    <string name="thermal_section_title">NO HEAT THERMAL GUARD</string>
+    <string name="thermal_guard_toggle">Dynamic Thermal Protection</string>
+    <string name="thermal_guard_desc">Monitors real battery temperature and dynamically lowers encoder bitrate at 40°C+ to prevent overheating without stopping capture</string>
+    <string name="thermal_cool_now">Cool &amp; Trim Now</string>
+
+    <string name="cleaner_section_title">REAL PHONE CLEANER</string>
+    <string name="cleaner_action_clean">Clean Cache &amp; Free RAM</string>
+    <string name="cleaner_system_storage">System Storage</string>
+
+    <string name="launcher_section_title">GAME LAUNCHER • AUTO-CLOSE BG APPS</string>
+    <string name="launcher_auto_close_title">Close Background Apps on Launch</string>
+    <string name="launcher_auto_close_desc">Terminates background processes and clears temp cache immediately before launching your game</string>
+    <string name="launcher_auto_dnd_title">Gaming Do Not Disturb</string>
+    <string name="launcher_auto_dnd_desc">Silence distracting alerts while playing (requires DND access)</string>
+    <string name="launcher_grant_dnd">Allow DND</string>
+    <string name="launcher_add_game">Add Game</string>
+    <string name="launcher_boost_play">Boost &amp; Play</string>
+    <string name="launcher_empty_games">No games auto-detected yet. Tap Add Game to pin Free Fire, BGMI, or any installed game.</string>
+
+    <string name="crosshair_section_title">PRO AIM CROSSHAIR HUD</string>
+    <string name="crosshair_toggle_title">Center Screen Aim Reticle</string>
+    <string name="crosshair_toggle_desc">Non-touchable crimson tactical reticle drawn over games (requires overlay access)</string>
+
+    <!-- Clips / Recordings -->
+    <string name="clips_title">Captured Clips</string>
+    <string name="clips_empty_title">No Gameplay Captured Yet</string>
+    <string name="clips_empty_subtitle">Hit Start on the Recorder tab or launch a game from Booster to record at 60 or 120 FPS.</string>
+    <string name="clips_go_record">Open Recorder</string>
+    <string name="clips_delete_title">Delete Recording?</string>
+    <string name="clips_delete_message">This will permanently remove "%1$s" from your device.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Capture Settings</string>
+    <string name="settings_video_section">VIDEO ENCODER</string>
+    <string name="settings_audio_section">AUDIO CAPTURE</string>
+    <string name="settings_hud_section">FLOATING HUD &amp; SESSION</string>
+    <string name="settings_resolution">Resolution</string>
+    <string name="settings_bitrate">Video Bitrate</string>
+    <string name="settings_audio_bitrate">Audio Bitrate</string>
+    <string name="settings_countdown">Countdown Timer</string>
+    <string name="settings_auto_overlay">Auto-Show Floating Controls</string>
+    <string name="settings_auto_overlay_desc">Automatically display the crimson floating bubble when recording or launching a game</string>
+    <string name="settings_overlay_opacity">Floating Bubble Opacity</string>
+    <string name="settings_start_over_title">Start Over &amp; Reset</string>
+    <string name="settings_start_over_desc">Reset all recorder settings to clean 60 FPS Crimson defaults</string>
+    <string name="settings_reset_confirm_title">Start Over with Defaults?</string>
+    <string name="settings_reset_confirm_msg">All capture preferences (FPS, resolution, bitrate, audio, thermal guard, and floating HUD) will be restored to default values. Saved clips will not be deleted.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">No1 Recorder Capture Service</string>
+    <string name="notification_channel_desc">Active game screen, internal audio &amp; thermal guard controls</string>
+    <string name="notification_recording_title">No1 Recorder • Recording</string>
+    <string name="notification_paused_title">No1 Recorder • Paused</string>
+    <string name="notification_ready_title">No1 Recorder • Floating HUD Ready</string>
+
+    <!-- Start Over Dialog -->
+    <string name="start_over_dialog_title">Start Over Recording?</string>
+    <string name="start_over_dialog_message">Discard the current clip and restart a fresh recording from 00:00 immediately.</string>
+
+    <!-- Messages -->
+    <string name="msg_clip_saved">Saved clip: %1$s</string>
+    <string name="msg_restarted">Restarted recording from 00:00</string>
+    <string name="msg_permission_audio_denied">Microphone permission is required for game audio or voice capture. Recording muted instead.</string>
+    <string name="msg_permission_capture_denied">Screen capture permission was cancelled.</string>
+    <string name="msg_internal_audio_api_note">Internal game audio requires Android 10 or higher. Falling back to Microphone on older Android versions.</string>
+    <string name="msg_settings_reset">Recorder settings reset to defaults</string>
+    <string name="msg_clip_deleted">Recording deleted</string>
+    <string name="msg_cleaned_phone">Cleaned %1$s cache • Trimmed %2$d background apps</string>
+    <string name="msg_boost_launched">Boosted %1$s • Trimmed %2$d background apps</string>
+    <string name="msg_thermal_cooled">No-Heat Guard active (%1$.1f°C): encoder bitrate reduced to stay cool</string>
+</resources>
